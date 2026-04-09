@@ -16,7 +16,7 @@ const EASE_IN_MS: u32 = 800;
 const INTENSITY_ON: u8 = 100;
 const INTENSITY_OFF: u8 = 0;
 const LDR_THRESHOLD: u16 = 950;
-const LDR_HYSTERESIS: u16 = 100;
+const LDR_HYSTERESIS: u16 = 150;
 const DEBOUNCE_MS: u32 = 300;
 
 enum State {
